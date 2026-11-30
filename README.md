@@ -32,3 +32,5 @@ yhden commit-viestin korjasin Commit (Amend) -toiminnolla ennen pushia.
 Seuraavalla kerralla tarkistaisin ennen jokaista commitia, missä haarassa
 olen ja mitä tiedostoja commitoin, ja kirjoittaisin commit-viestit heti
 kunnolla.
+
+Okko Kuustenmaa  2608095
